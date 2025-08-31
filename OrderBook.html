@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mr. Burger Cafe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>🍔 Menu</h2>
+      <ul>
+        <li>Burgers</li>
+        <li>Fries</li>
+        <li>Pizzas</li>
+        <li>Drinks</li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <header>
+        <div class="title">Mr. Burger</div>
+        <input type="text" id="searchBar" placeholder="Search item..." />
+      </header>
+
+      <section class="items" id="itemList">
+        <!-- JS will load items here -->
+      </section>
+    </main>
+
+    <aside class="order">
+      <h2>Your Order 🧾</h2>
+      <ul id="cartItems"></ul>
+      <p>Total: ₹<span id="totalAmount">0</span></p>
+      <button onclick="makePayment()">Pay Now</button>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
